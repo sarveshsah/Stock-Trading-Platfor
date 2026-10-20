@@ -3,7 +3,6 @@ if(process.env.NODE_ENV !="production"){
 }
 const express = require('express');
 const app = express();
-
 const port = process.env.PORT || 8080;
 const mongoose = require("mongoose");
 const bodyParser = require('body-parser');
@@ -11,7 +10,8 @@ const cors = require('cors');
 const DbUrl = process.env.MONGO_URI
 const {HoldingModel} = require('./model/Holdingmodel');
 const {PositionModel} = require('./model/Positionmodel');
-const {Ordermodel} = require('./model/Ordermodel')
+const {Ordermodel} = require('./model/Ordermodel');
+const { Employeemodel } = require("./model/employeemodel");
 app.use(cors());
 app.use(bodyParser.json())
 app.get('/addHolding',async(req,res)=>{
@@ -84,6 +84,12 @@ app.post('/newOrder',async(req,res)=>{
       });
       newOrder.save();
       res.send("Order Saved!");
+})
+
+app.post('/signup',(req,res)=>{
+  Employeemodel.create(req.body)
+  .then(employees =>res.json(employees))
+  .catch(err =>res.json(err));
 })
 async function main(){
     try{
