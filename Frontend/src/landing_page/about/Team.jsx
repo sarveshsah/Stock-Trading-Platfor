@@ -9,7 +9,7 @@ export default function Team(){
                 <div className=" container ">
                     <div className=" row  p-5 pb-5 " style={{lineHeight:"1.8", fontSize:"1.2rem"}}>
                 <div className="col-md-12 col-lg-6">
-                     <img  className ="photo" src="public\media\Images\nithin-kamath.jpg" alt="" />
+                     <img  className ="photo" src="/media/Images/nithin-kamath.jpg" alt="" />
                      <div className='text-center'>
                      <h5>Nithin Kamath</h5>
                      <p>Founder, CEO</p>
