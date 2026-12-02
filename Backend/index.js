@@ -17,8 +17,8 @@ const {Ordermodel} = require('./model/Ordermodel');
 app.use(bodyParser.json())
 const cookieParser = require("cookie-parser");
 const allowedOrigins = [
-  "http://localhost:5173",
-  "http://localhost:3000",
+  "https://stock-trading-frontend-vxlm.onrender.com",
+  "https://stock-trading-dashboard-vbw6.onrender.com",
   process.env.FRONTEND_ORIGIN,
   process.env.DASHBOARD_ORIGIN,
 ].filter(Boolean);
