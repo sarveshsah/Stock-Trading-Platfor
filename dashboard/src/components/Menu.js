@@ -13,7 +13,7 @@ const Menu = ({ username }) => {
   const handleLogout = async () => {
     try {
       await axios.post("https://stock-trading-backend-t5eo.onrender.com/logout", {}, { withCredentials: true });
-      window.location.replace("http://localhost:5173/login");
+      window.location.replace("https://github.com/sarveshsah/Stock-Trading-Platfor/login");
     } catch (error) {
       setLogoutError(error.response?.data?.message || "Unable to log out. Please try again.");
     }
