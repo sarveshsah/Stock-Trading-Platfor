@@ -1,0 +1,136 @@
+.signup-page-container {
+  margin-top: 100px;
+  margin-bottom: 50px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+.header-section {
+  margin-bottom: 80px;
+}
+
+.main-heading {
+  font-size: 1.75rem;
+  font-weight: 500;
+  color: #424242;
+  margin-bottom: 20px;
+  letter-spacing: -0.5px;
+}
+
+.sub-heading {
+  font-size: 1.25rem;
+  color: #666;
+}
+.form-section {
+  padding-left: 50px;
+}
+
+.form-heading {
+  font-size: 2rem;
+  font-weight: 500;
+  color: #424242;
+  margin-bottom: 8px;
+}
+
+.form-subheading {
+  font-size: 1rem;
+  margin-bottom: 35px;
+}
+.mobile-input-group {
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+  transition: border-color 0.2s ease-in-out;
+}
+
+.mobile-input-group:focus-within {
+  border-color: #387ed1;
+}
+
+.country-code {
+  background-color: transparent;
+  border: none;
+  border-right: 1px solid #e0e0e0;
+  color: #424242;
+  font-weight: 500;
+  padding: 12px 15px;
+}
+
+.flag-icon {
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+.mobile-input {
+  border: none;
+  padding: 12px 15px;
+  font-size: 1rem;
+  color: #424242;
+}
+
+.mobile-input:focus {
+  box-shadow: none;
+  border-color: transparent;
+  outline: none;
+}
+
+.signup-btn {
+  background-color: #387ed1;
+  border: none;
+  padding: 12px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  border-radius: 4px;
+  margin-top: 10px;
+  transition: background-color 0.2s;
+}
+.login-btn{
+    background-color: #76f44081;
+  border: none;
+  padding: 12px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  border-radius: 4px;
+  margin-top: 10px;
+  transition: background-color 0.2s;
+}
+.get-otp-btn:hover {
+  background-color: #2b61a3;
+}
+.disclaimer-text {
+  font-size: 0.8rem;
+  color: #9b9b9b;
+}
+
+.disclaimer-text a {
+  color: #387ed1;
+  text-decoration: none;
+}
+
+.disclaimer-text a:hover {
+  text-decoration: underline;
+  color: #2b61a3;
+}
+
+.nri-link {
+  font-size: 0.95rem;
+  color: #666;
+}
+
+.nri-link a {
+  color: #387ed1;
+  text-decoration: none;
+}
+
+.nri-link a:hover {
+  color: #2b61a3;
+}
+
+@media (max-width: 768px) {
+  .form-section {
+    padding-left: 15px;
+    margin-top: 40px;
+  }
+  
+  .main-heading {
+    font-size: 2rem;
+  }
+}
