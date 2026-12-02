@@ -68,7 +68,7 @@ export default function Signup  () {
         <div className="col-md-7 d-none d-md-block text-center">
           <div className="graphics-container">
             <img 
-              src="https://zerodha.com/static/images/account_open.svg" 
+              src="/media/Images/account_open.svg" 
               alt="Zerodha Platforms Ecosystem" 
               className="img-fluid" 
             />

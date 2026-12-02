@@ -18,7 +18,7 @@ export default function ProductPage() {
                 productName="Console"
                 productDescription="The central dashboard for your Zerodha account. Gain insights into your trades and investments with in-depth reports and visualisations."
                 learnMore=""
-                imageURL="/media/images/console.png"
+                imageURL="/media/Images/console.png"
             />
             <LeftSection
                 imageURL="/media/Images/coin.png"

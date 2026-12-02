@@ -9,7 +9,7 @@ describe('Hero Component',()=>{
           render(<Hero />);
           const heroImage = screen.getByAltText('Hero Image');
           expect(heroImage).toBeInTheDocument();
-          expect(heroImage).toHaveAttribute('src','public/media/images/homeHero.png');
+          expect(heroImage).toHaveAttribute('src','/media/Images/homeHero.png');
      });
          test('renders signup button',()=>{
           render(<Hero />);
