@@ -7,7 +7,7 @@ import GeneralContext from "./GeneralContext";
 import "./BuyActionWindow.css";
 
 const API_URL = (
-  process.env.REACT_APP_API_URL || "http://localhost:8080"
+  process.env.REACT_APP_API_URL || "https://stock-trading-backend-t5eo.onrender.com"
 ).replace(/\/$/, "");
 
 const BuyActionWindow = ({ uid, mode }) => {
