@@ -12,17 +12,17 @@ function Pricing() {
           </a>
         </div>
         <div className='col-md-12 col-lg-6 pricing0'>
-          <img src="public/media/images/pricing0.svg" alt="Pricing0Image" />
+          <img src="/media/images/pricing0.svg" alt="Pricing0Image" />
           <p>Free account
             opening</p>
         </div>
         <div className='col-md-12 col-lg-6 equity'>
-          <img src="public/media/images/pricingEquity.svg" alt="" />
+          <img src="/media/images/pricingEquity.svg" alt="" />
           <p>Free equity delivery
             and direct mutual funds</p>
         </div>
         <div className='col-md-12 col-lg-6 trades'>
-          <img src="public/media/images/intradayTrades.svg" alt="" />
+          <img src="/media/images/intradayTrades.svg" alt="" />
           <p>Intraday and
             F&O</p>
         </div>

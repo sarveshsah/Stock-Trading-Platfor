@@ -5,7 +5,7 @@ export default function Universe (){
                 <h2>The Zerodha Universe</h2>
                 <p>Extend your trading and investment experience even further with our partner platforms</p>
                 <div className="col-md-4 p-3">
-                    <img src="public/media/Images/zerodhaFundhouse.png" alt="ProductName" style={{height:"2rem",width:"10rem"}}/>
+                    <img src="/media/Images/zerodhaFundhouse.png" alt="ProductName" style={{height:"2rem",width:"10rem"}}/>
                     <p className="text-muted">
                         <a href="" style={{textDecoration:"none", color:"gray"}} >Our asset management venture </a>
                         <br />
@@ -14,7 +14,7 @@ export default function Universe (){
                         <a href=""style={{textDecoration:"none", color:"gray"}}>funds to help you save for your goals.</a>
                     </p>
                     <div>
-                    <img src="public/media/Images/streakLogo.png" alt="ProductName" style={{height:"5rem",width:"10rem"}}/>
+                    <img src="/media/Images/streakLogo.png" alt="ProductName" style={{height:"5rem",width:"10rem"}}/>
                     <p className="text-muted">
                         <a href="" style={{textDecoration:"none", color:"gray"}} >Systematic trading platform  </a>
                         <br />
@@ -25,7 +25,7 @@ export default function Universe (){
                     </div>
                     </div>
                      <div className="col-md-4 p-3">
-                    <img src="public/media/Images/sensibullLogo.svg" alt="ProductName"  style={{height:"5rem",width:"10rem"}}/>
+                    <img src="/media/Images/sensibullLogo.svg" alt="ProductName"  style={{height:"5rem",width:"10rem"}}/>
                      <p className="text-muted">
                         <a href="" style={{textDecoration:"none", color:"gray"}} >Options trading platform that lets you </a>
                         <br />
@@ -34,7 +34,7 @@ export default function Universe (){
                         <a href=""style={{textDecoration:"none", color:"gray"}}>data points like open interest, FII/DII, and more.</a>
                     </p>
                     <div>
-                         <img src="public/media/Images/smallcaseLogo.png" alt="ProductName"  style={{height:"5rem",width:"10rem"}}/>
+                         <img src="/media/Images/smallcaseLogo.png" alt="ProductName"  style={{height:"5rem",width:"10rem"}}/>
                      <p className="text-muted">
                         <a href="" style={{textDecoration:"none", color:"gray"}} >Thematic investing platform  </a>
                         <br />
@@ -45,7 +45,7 @@ export default function Universe (){
                     </div>
                     </div>
                      <div className="col-md-4 p-3">
-                     <img src="public/media/Images/tijori.svg" alt="ProductName"  style={{height:"5rem",width:"10rem"}}/>
+                     <img src="/media/Images/tijori.svg" alt="ProductName"  style={{height:"5rem",width:"10rem"}}/>
                      <p className="text-muted">
                         <a href="" style={{textDecoration:"none", color:"gray"}} >Investment research platform  </a>
                         <br />
@@ -54,7 +54,7 @@ export default function Universe (){
                         <a href=""style={{textDecoration:"none", color:"gray"}}>sectors, supply chains, and more.</a>
                     </p>
                     <div>
-                          <img src="public/media/Images/dittoLogo.png" alt="ProductName"  style={{height:"5rem",width:"10rem"}}/>
+                          <img src="/media/Images/dittoLogo.png" alt="ProductName"  style={{height:"5rem",width:"10rem"}}/>
                      <p className="text-muted">
                         <a href="" style={{textDecoration:"none", color:"gray"}} >Personalized advice on life </a>
                         <br />

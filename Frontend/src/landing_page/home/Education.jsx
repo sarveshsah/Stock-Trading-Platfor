@@ -6,7 +6,7 @@ function Education () {
            <div className='row '>
               <div className='col-md-12 col-lg-6 mb-5'>
                <a href="#">
-                <img src="public/media/images/education.svg" alt="vardity image" />
+                <img src="/media/images/education.svg" alt="vardity image" />
                 </a>
               </div>
               <div className='col-md-12 col-lg-6 mb-5'>

@@ -15,7 +15,7 @@ function Navbar() {
     <nav className="navbar navbar-expand-lg bg-white border-bottom fixed-top site-navbar">
       <div className="container">
         <Link className="navbar-brand" to="/" onClick={() => setMenuOpen(false)}>
-          <img className="logo" src='./public/media/Images/logo.svg' alt="Company logo" />
+          <img className="logo" src='/media/Images/logo.svg' alt="Company logo" />
         </Link>
         <button
           className={`navbar-toggler menu-toggle ${menuOpen ? "is-open" : ""}`}

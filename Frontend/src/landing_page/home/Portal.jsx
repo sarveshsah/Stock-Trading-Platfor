@@ -8,9 +8,6 @@ export default function Portal() {
              <div className='col-lg-6'>
                <button className='portal-button btn sm-4'>My tickets</button>
              </div>
-            {/* <div class="input-group mb-3">
-            <input type="text"  class="form-control" placeholder="Username" aria-label="Username" aria-describedby="basic-addon1" />
-            </div> */}
         </div>
     )
 }

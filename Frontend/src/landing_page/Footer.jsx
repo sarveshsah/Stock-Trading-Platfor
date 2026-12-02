@@ -7,7 +7,7 @@ function Footer() {
        <div className='container  mt-5' >
         <div className='row mt-5'>
             <div className='col-md-12 col-lg-2  '>
-              <img className="logo" src="public/media/images/logo.svg" alt="" />
+              <img className="logo" src="/media/images/logo.svg" alt="" />
               <p>© 2010 - 2026, Zerodha Broking Ltd.</p>
               <p>All rights reserved.</p>
             </div>
