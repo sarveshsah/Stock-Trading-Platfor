@@ -18,7 +18,7 @@ function Awards() {
         </div>
         <div className=' col-md-12 col-lg-7 text-center'>
           <a href="">
-            <img src="/media/images/ecosystem.png" className="ecosystem-Img" alt="ecosystem.png" />
+            <img src="/media/Images/ecosystem.png" className="ecosystem-Img" alt="ecosystem.png" />
           </a>
           
             <div className='text-center'>
@@ -35,7 +35,7 @@ function Awards() {
       </div>
       <div className='row'>
         <div className='col-12 text-center'>
-        <img src="/media/images/press-logos.png" alt="press-logo.png" className='Press-logo-Img' />
+        <img src="/media/Images/press-logos.png" alt="press-logo.png" className='Press-logo-Img' />
         </div>
       </div>
     </div>

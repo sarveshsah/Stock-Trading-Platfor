@@ -15,10 +15,10 @@ export default function LeftSection({imageURL, productName, productDescription, 
                     </div>
                     <div className="mt-3">
                     <a href={googleplay}>
-                    <img src="/media/images/googlePlayBadge.svg" />
+                    <img src="/media/Images/googlePlayBadge.svg" />
                     </a>
                     <a href={appstore}>
-                    <img src="/media/images/appstoreBadge.svg" style={{marginLeft:"50px"}}/>
+                    <img src="/media/Images/appstoreBadge.svg" style={{marginLeft:"50px"}}/>
                     </a>
                     </div>
                 </div>
