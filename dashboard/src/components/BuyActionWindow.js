@@ -1,5 +1,4 @@
-import React, { useState } from "react";
-import { Link } from "react-router-dom";
+import React, { useContext, useState } from "react";
 
 import axios from "axios";
 
@@ -7,23 +6,42 @@ import GeneralContext from "./GeneralContext";
 
 import "./BuyActionWindow.css";
 
-const BuyActionWindow = ({ uid }) => {
+const API_URL = (
+  process.env.REACT_APP_API_URL || "http://localhost:8080"
+).replace(/\/$/, "");
+
+const BuyActionWindow = ({ uid, mode }) => {
+  const { closeBuyWindow } = useContext(GeneralContext);
   const [stockQuantity, setStockQuantity] = useState(1);
   const [stockPrice, setStockPrice] = useState(0.0);
+  const [error, setError] = useState("");
+  const [isSubmitting, setIsSubmitting] = useState(false);
 
-  const handleBuyClick = () => {
-    axios.post("http://localhost:8080/newOrder", {
-      name: uid,
-      qty: stockQuantity,
-      price: stockPrice,
-      mode: "BUY",
-    });
+  const handleTradeClick = async (event) => {
+    event.preventDefault();
+    setError("");
+    setIsSubmitting(true);
 
-    GeneralContext.closeBuyWindow();
+    try {
+      await axios.post(`${API_URL}/newOrder`, {
+        name: uid,
+        qty: Number(stockQuantity),
+        price: Number(stockPrice),
+        mode,
+      });
+      closeBuyWindow();
+    } catch (requestError) {
+      setError(
+        requestError.response?.data?.message ||
+          "Unable to place order. Please try again."
+      );
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const handleCancelClick = () => {
-    GeneralContext.closeBuyWindow();
+    closeBuyWindow();
   };
 
   return (
@@ -57,14 +75,25 @@ const BuyActionWindow = ({ uid }) => {
       <div className="buttons">
         <span>Margin required ₹140.65</span>
         <div>
-          <Link className="btn btn-blue" onClick={handleBuyClick}>
-            Buy
-          </Link>
-          <Link to="" className="btn btn-grey" onClick={handleCancelClick}>
+          <button
+            type="button"
+            className="btn btn-blue"
+            onClick={handleTradeClick}
+            disabled={isSubmitting}
+          >
+            {isSubmitting ? "Submitting..." : mode === "BUY" ? "Buy" : "Sell"}
+          </button>
+          <button
+            type="button"
+            className="btn btn-grey"
+            onClick={handleCancelClick}
+            disabled={isSubmitting}
+          >
             Cancel
-          </Link>
+          </button>
         </div>
       </div>
+      {error && <p role="alert">{error}</p>}
     </div>
   );
 };

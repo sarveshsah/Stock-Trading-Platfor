@@ -1,17 +1,22 @@
 import React, { useState } from "react";
-
+import axios from "axios";
 import { Link } from "react-router-dom";
 
-const Menu = () => {
+const Menu = ({ username }) => {
   const [selectedMenu, setSelectedMenu] = useState(0);
-  const [isProfileDropdownOpen, setIsProfileDropdownOpen] = useState(false);
+  const [logoutError, setLogoutError] = useState("");
 
   const handleMenuClick = (index) => {
     setSelectedMenu(index);
   };
 
-  const handleProfileClick = (index) => {
-    setIsProfileDropdownOpen(!isProfileDropdownOpen);
+  const handleLogout = async () => {
+    try {
+      await axios.post("http://localhost:8080/logout", {}, { withCredentials: true });
+      window.location.replace("http://localhost:5173/login");
+    } catch (error) {
+      setLogoutError(error.response?.data?.message || "Unable to log out. Please try again.");
+    }
   };
 
   const menuClass = "menu";
@@ -19,7 +24,7 @@ const Menu = () => {
 
   return (
     <div className="menu-container">
-      <img src="logo.png" style={{ width: "50px" }} />
+      <img src="logo.png" alt="Platform logo" style={{ width: "50px" }} />
       <div className="menus">
         <ul>
           <li>
@@ -90,10 +95,14 @@ const Menu = () => {
           </li>
         </ul>
         <hr />
-        <div className="profile" onClick={handleProfileClick}>
+        <div className="profile">
           <div className="avatar">ZU</div>
-          <p className="username">USERID</p>
+          <p className="username">{username}</p>
+          <button type="button" className="logout-button" onClick={handleLogout}>
+            Logout
+          </button>
         </div>
+        {logoutError && <p className="logout-error" role="alert">{logoutError}</p>}
       </div>
     </div>
   );

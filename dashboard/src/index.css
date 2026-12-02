@@ -324,6 +324,25 @@ hr {
   font-weight: 300;
 }
 
+.logout-button {
+  border: 0;
+  background: transparent;
+  color: rgb(70, 70, 70);
+  cursor: pointer;
+  font-size: 0.8rem;
+  margin-left: 12px;
+}
+
+.logout-button:hover {
+  color: rgb(245, 104, 52);
+}
+
+.logout-error {
+  color: #b00020;
+  font-size: 0.75rem;
+  margin-left: 8px;
+}
+
 /* sudo selectors */
 
 .menu:hover {
