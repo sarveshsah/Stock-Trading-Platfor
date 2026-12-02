@@ -41,7 +41,7 @@ export default function Signup  () {
       if (success) {
         handleSuccess(message);
         setTimeout(() => {
-          window.location.assign("http://localhost:3000/");
+          window.location.assign("https://stock-trading-dashboard-vbw6.onrender.com");
         }, 1000);
       } else {
         handleError(message);
