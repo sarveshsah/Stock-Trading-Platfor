@@ -9,7 +9,7 @@ function Navbar() {
     ["Pricing", "/pricing"],
     ["Support", "/support"],
     ["Signup", "/signup"],
-    ["login", "/login"],
+    
   ];
   return (
     <nav className="navbar navbar-expand-lg bg-white border-bottom fixed-top site-navbar">
